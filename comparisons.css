@@ -14,3 +14,6 @@
 @media(max-width:900px){.cmp .cmp-hero-grid{grid-template-columns:1fr}.cmp .preview{max-width:600px}.cmp .cmp-cards,.cmp .sources{grid-template-columns:1fr 1fr}.cmp .cmp-cta{padding:42px;display:block}.cmp .cmp-cta .btn{margin-top:24px}}
 @media(max-width:600px){.cmp .cmp-hero{padding:56px 0}.cmp .cmp-metrics{grid-template-columns:1fr 1fr}.cmp .cmp-metric{padding:20px}.cmp .cmp-metric:last-child{grid-column:span 2;border-top:1px solid var(--line)}.cmp .cmp-section{padding:60px 0}.cmp .cmp-cards,.cmp .sources{grid-template-columns:1fr}.cmp .controls{display:grid}.cmp .count{margin-left:0}.cmp .search{min-width:0;width:100%;max-width:none}.cmp .cmp-cta{padding:30px}.cmp .comparison th:first-child,.cmp .comparison td:first-child{min-width:150px}.cmp .legend{gap:12px}}
 .cmp .cmp-hero{padding:72px 0 40px}.cmp .cmp-hub{grid-template-columns:repeat(2,1fr)}@media(max-width:700px){.cmp .cmp-hub{grid-template-columns:1fr}}
+.cmp .cmp-hub .cmp-card{border-top:4px solid var(--accent)}
+.cmp .cmp-hub .cmp-card .btn{background:var(--accent);color:var(--on-accent)}
+.cmp .cmp-hub .cmp-card .btn:hover{background:var(--accent-hover)}
