@@ -59,7 +59,7 @@
 .cmp .hidden{display:none!important}
 @media(max-width:900px){.cmp .cmp-hero-grid{grid-template-columns:1fr}.cmp .preview{max-width:600px}.cmp .cmp-cards,.cmp .sources{grid-template-columns:1fr 1fr}.cmp .cmp-cta{padding:42px;display:block}.cmp .cmp-cta .btn{margin-top:24px}}
 @media(max-width:600px){.cmp .cmp-hero{padding:56px 0}.cmp .cmp-metrics{grid-template-columns:1fr 1fr}.cmp .cmp-metric{padding:20px}.cmp .cmp-metric:last-child{grid-column:span 2;border-top:1px solid var(--line)}.cmp .cmp-section{padding:60px 0}.cmp .cmp-cards,.cmp .sources{grid-template-columns:1fr}.cmp .controls{display:grid}.cmp .count{margin-left:0}.cmp .search{min-width:0;width:100%;max-width:none}.cmp .cmp-cta{padding:30px}.cmp .comparison th:first-child,.cmp .comparison td:first-child{min-width:150px}.cmp .legend{gap:12px}}
-.cmp .comparison .fibodo-col{background:var(--accent-soft);border-left:2px solid var(--accent);border-right:2px solid var(--accent)}
-.cmp .comparison thead th.fibodo-col{background:var(--accent);color:var(--on-accent);border-bottom-color:var(--accent)}
-.cmp .comparison .category-row td{background:#ffe9db}
+.cmp .comparison .fibodo-col{background:var(--accent-soft);border-left:2px solid var(--accent-ink);border-right:2px solid var(--accent-ink)}
+.cmp .comparison thead th.fibodo-col{background:var(--accent-ink);color:#fff;border-bottom-color:var(--accent-ink)}
+.cmp .comparison .category-row td{background:var(--accent-soft)}
 .cmp .comparison .fibodo-col .status.yes{background:#fff;color:var(--accent-ink)}
