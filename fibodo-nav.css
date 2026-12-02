@@ -42,6 +42,8 @@
 #core-navigation .mega-link strong{display:flex;align-items:center;gap:9px;font-size:1.05rem;letter-spacing:-.03em;margin-bottom:4px}
 #core-navigation .mega-link strong::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 1px #15161522}
 #core-navigation .mega-link span{display:block;color:var(--muted);font-size:.86rem;line-height:1.4}
+#core-navigation #mega-products .mega-grid{align-self:start;align-items:stretch;grid-auto-rows:1fr}
+#core-navigation #mega-products .mega-link{height:100%;box-sizing:border-box}
 #core-navigation .mega-link.plain strong::before{display:none}
 #core-navigation .mega-link.plain{padding:13px 16px;background:#fff}
 #core-navigation .menu-toggle{display:none;margin-left:auto;background:#fff;border:1px solid #d6dbd3;border-radius:8px;width:48px;height:48px;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:5px}
