@@ -26,3 +26,4 @@
 
 .free-app-banner{display:inline-block;margin:0 0 22px;padding:10px 16px;border:2px solid #00a870;border-radius:10px;background:#e8f6ef;color:#10241b;font-size:15px}
 .free-app-banner b{color:#007a52}
+html,body{overflow-x:clip}
