@@ -19,7 +19,7 @@
           <span class="fitness-plan-label">Run your business</span>
           <h3>CORE</h3>
           <p>Everything you need to run your business.</p>
-          <div class="fitness-plan-price"><strong>£25</strong><span> / month</span></div>
+          <div class="fitness-plan-price"><strong>£49</strong><span> / month</span></div>
           <p class="fitness-billing">Billed monthly</p>
           <a class="fitness-plan-button" href="${signup}" target="_blank" rel="noopener noreferrer">Change to CORE</a>
         </article>
@@ -35,7 +35,7 @@
           <span class="fitness-plan-label">No limits</span>
           <h3>CORE Ultimate</h3>
           <p>Reach further, build a business with no limits.</p>
-          <div class="fitness-plan-price"><strong>£199</strong><span> / month</span></div>
+          <div class="fitness-plan-price"><strong>£149</strong><span> / month</span></div>
           <p class="fitness-billing">Billed monthly</p>
           <a class="fitness-plan-button" href="${signup}" target="_blank" rel="noopener noreferrer">Change to CORE Pro</a>
         </article>
