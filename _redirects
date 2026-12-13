@@ -244,3 +244,6 @@
 /work-with-us.html /jobs.html 301
 /yoga.html /sectors/yoga.html 301
 /yogaapp.html /sectors/yoga.html 301
+
+# Canonical host and homepage (audit CHG-0002)
+https://www.fibodo.com/* https://fibodo.com/:splat 301!

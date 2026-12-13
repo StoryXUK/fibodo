@@ -3,8 +3,23 @@ Allow: /
 Disallow: /offer/
 Disallow: /landing_pages/
 Disallow: /prizedraw/
-Disallow: /login.html
-Disallow: /register.html
-Disallow: /switch.html
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
 
 Sitemap: https://fibodo.com/sitemap.xml

@@ -1,0 +1,18 @@
+# fibodo
+> fibodo is UK booking and business software (fibodo Limited, London) for experience-led businesses: independent coaches, gyms, studios, clubs, creators and multi-site operators.
+
+## Products
+- [CORE by fibodo](https://fibodo.com/products/core.html): for independent coaches, trainers and instructors. [Pricing](https://fibodo.com/products/core-pricing.html)
+- [GALAXY by fibodo](https://fibodo.com/products/galaxy.html): for gyms, studios and clubs. [Pricing](https://fibodo.com/products/galaxy-pricing.html)
+- [PULSAR by fibodo](https://fibodo.com/products/pulsar.html): for creators and educators. [Pricing](https://fibodo.com/products/pulsar-pricing.html)
+- [ENTERPRISE by fibodo](https://fibodo.com/products/enterprise.html): for multi-site organisations. [Pricing](https://fibodo.com/products/enterprise-pricing.html)
+
+## Key pages
+- [Pricing](https://fibodo.com/pricing.html)
+- [Features](https://fibodo.com/features/index.html)
+- [Business types](https://fibodo.com/sectors.html)
+- [Apps](https://fibodo.com/apps.html)
+- [Comparisons](https://fibodo.com/comparisons.html)
+- [Switch to fibodo](https://fibodo.com/switch.html)
+- [Trust centre](https://fibodo.com/trust.html)
+- [Contact](https://fibodo.com/contact-us.html)
