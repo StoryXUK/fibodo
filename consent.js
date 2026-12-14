@@ -51,7 +51,7 @@
     el.setAttribute('role', 'dialog');
     el.setAttribute('aria-label', 'Cookie consent');
     var main =
-      '<p>We use cookies to improve performance, to keep this site working, analyse traffic, and personalise content or ads. Essential cookies are always active so the site functions properly. Choose <strong>Accept All</strong> to allow all cookies, or <strong>Manage</strong> to customise your preferences. Read our <a href="' + base + 'privacy-policy.html">Cookie Policy and Privacy Policy</a> for details.</p>' +
+      '<p>We use cookies to improve performance, to keep this site working, analyse traffic, and personalise content or ads. Essential cookies are always active so the site functions properly. Choose <strong>Accept All</strong> to allow all cookies, or <strong>Manage</strong> to customise your preferences. Read our <a href="' + base + 'cookie-policy.html">Cookie Policy</a> and <a href="' + base + 'privacy-policy.html">Privacy Policy</a> for details.</p>' +
       '<div class="fb-actions"><button type="button" data-v="granted">Accept All</button><button type="button" data-manage>Manage</button></div>';
     var prefs =
       '<p><strong>Manage cookie preferences</strong></p>' +
