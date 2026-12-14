@@ -1657,7 +1657,27 @@ body {background:#07120f;}
 .hero:after {background:linear-gradient(90deg,rgba(5,20,13,.82) 0%,rgba(5,20,13,.62) 35%,rgba(5,20,13,.12) 66%,transparent 88%)!important;}
 @media(max-width:900px){.hero{display:flex;min-height:720px;padding-bottom:20px!important}.hero-art{order:initial!important;object-position:62% center!important}}
 @media(max-width:620px){.hero{min-height:760px;padding-bottom:35px!important}.hero-art{object-position:63% center!important}.hero:after{background:linear-gradient(90deg,rgba(5,20,13,.9),rgba(5,20,13,.65) 65%,rgba(5,20,13,.28))!important}}
-</style><link id="fibodo-nav-css" rel="stylesheet" href="../fibodo-nav.css"></head>
+</style><link id="fibodo-nav-css" rel="stylesheet" href="../fibodo-nav.css"><link rel="stylesheet" href="../css/bootstrap/bootstrap-icons.min.css"><style>
+.site-footer{background:#191b19;color:#d4d8d2;border-top:1px solid #3a3d39;padding:64px 0 28px;font-size:.92rem;font-family:Inter,system-ui,sans-serif;line-height:1.55}
+.site-footer *,.site-footer *::before,.site-footer *::after{box-sizing:border-box}
+.site-footer a{text-decoration:none;color:#d4d8d2}.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer .wrap{width:min(1240px,calc(100% - 48px));margin-inline:auto}
+.site-footer ul{list-style:none;padding:0;margin:0}.site-footer li::before{content:none}
+.site-footer .foot-grid{display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:34px}
+.site-footer .brand-word{display:inline-flex;flex-direction:column;align-items:flex-end;font-size:30px;font-weight:900;letter-spacing:-.085em;line-height:.85;color:#fff}
+.site-footer .brand-word small{font-size:11px;letter-spacing:.01em;margin-top:6px;font-weight:600}
+.site-footer .foot-brand p{margin:18px 0;max-width:280px;color:#a7aca4}
+.site-footer .foot-col h4{font-size:.76rem;text-transform:uppercase;letter-spacing:.11em;color:#fff;margin:0 0 14px;font-weight:750}
+.site-footer .foot-col li{margin:8px 0}
+.site-footer .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px}
+.site-footer .dot.core{background:#ff8a3d}.site-footer .dot.galaxy{background:#c7f498}.site-footer .dot.pulsar{background:#c9a8ff}.site-footer .dot.enterprise{background:#6cb0ff}
+.site-footer .foot-social{display:flex;gap:10px}
+.site-footer .foot-social a{display:flex;width:38px;height:38px;border:1px solid #555a53;border-radius:8px;align-items:center;justify-content:center}
+.site-footer .foot-social a:hover{background:#fff;color:#151615}
+.site-footer .foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:48px;padding-top:22px;border-top:1px solid #3a3d39;color:#a7aca4;font-size:.85rem}
+@media(max-width:1050px){.site-footer .foot-grid{grid-template-columns:repeat(3,1fr)}.site-footer .foot-brand{grid-column:1/-1}}
+@media(max-width:740px){.site-footer .foot-grid{grid-template-columns:1fr 1fr}}
+</style></head>
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TNC2P2L9" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -1821,15 +1841,9 @@ body {background:#07120f;}
                         </div>
                     </article>
                 </div>
-                <div class="section-cta"><a class="button" href="https://web.fibodo.com/signup/information/?app=g2&amp;p=2026-christmas-offer">Claim your offer</a></div>
             </div>
         </section>
     </main>
-    <footer class="campaign-footer">
-        <div class="wrap">
-            <span>Galaxy by fibodo</span>
-            <a href="mailto:contact@fibodo.com">contact@fibodo.com</a>
-        </div>
-    </footer>
+    <footer data-site-footer></footer>
 <script src="../navigation.js"></script><script src="../meta-pixel.js"></script></body>
 </html>
