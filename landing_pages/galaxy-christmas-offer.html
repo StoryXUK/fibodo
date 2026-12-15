@@ -1637,7 +1637,7 @@ body {background:#07120f;}
 
 </style>
 <style>
-.capability-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:42px}
+.capability-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:42px}
 .capability-grid span{padding:20px 22px;border:1px solid #d8bc7d36;border-radius:7px;background:#153025;color:#eee9dc;font-size:14px}
 .cookie-panel{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);width:min(900px,calc(100% - 32px));background:#151c18;color:#fff;z-index:9999;padding:26px 30px;border:1px solid #d8bc7d88;border-radius:15px;box-shadow:0 20px 75px #000b}
 .cookie-panel[hidden],#cookie-preferences[hidden]{display:none}
@@ -1649,6 +1649,7 @@ body {background:#07120f;}
 #cookie-preferences{padding-top:14px;border-top:1px solid #ffffff22;margin-top:16px}
 #cookie-preferences label{display:block;margin:14px 0;font-size:14px}
 .cookie-settings{background:none;color:#d8bc7d;border:0;text-decoration:underline;cursor:pointer;font-size:12px;margin:10px 6% 20px}
+@media(max-width:900px){.capability-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:650px){.capability-grid{grid-template-columns:1fr 1fr}.cookie-panel{bottom:10px;padding:18px;max-height:85vh;overflow:auto}}
 @media(max-width:420px){.capability-grid{grid-template-columns:1fr}}
 </style><style>
@@ -1769,10 +1770,37 @@ body {background:#07120f;}
           <div class="wrap"><p class="eyebrow">List of features</p>
           <h2 id="capabilities-heading">More than software.<br><span>Your complete operating system.</span></h2>
           <div class="capability-grid">
-            <span>Facility Manager</span><span>Bookings &amp; payments</span><span>Planner &amp; dynamic pricing</span>
-            <span>CRM &amp; marketing</span><span>Messages &amp; financial reports</span><span>Website &amp; free hosting</span>
-            <span>Memberships &amp; vouchers</span><span>Staff Manager</span><span>OnDemand library</span>
-            <span>HD live streaming</span><span>Member Performance Centre</span><span>Analytics</span>
+            <span>AI</span>
+            <span>Analytics</span>
+            <span>Bookings</span>
+            <span>Business App</span>
+            <span>Business Profile</span>
+            <span>Client Apps</span>
+            <span>Community</span>
+            <span>CRM</span>
+            <span>Dynamic Pricing</span>
+            <span>Facility Manager</span>
+            <span>Financials</span>
+            <span>Integrations</span>
+            <span>Lead Gen</span>
+            <span>Live Streaming</span>
+            <span>Marketing</span>
+            <span>Memberships</span>
+            <span>Messages</span>
+            <span>OnDemand Library</span>
+            <span>Payments</span>
+            <span>Performance Centre</span>
+            <span>Planner</span>
+            <span>Product Library</span>
+            <span>Rewards</span>
+            <span>Scheduling</span>
+            <span>Security</span>
+            <span>Staff Management</span>
+            <span>Store</span>
+            <span>Subscriptions</span>
+            <span>Support</span>
+            <span>Vouchers</span>
+            <span>Website &amp; Hosting</span>
           </div></div>
         </section>
         <section class="beyond">
