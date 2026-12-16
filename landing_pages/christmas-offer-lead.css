@@ -1,0 +1,105 @@
+.christmas-lead-dialog,
+.christmas-lead-page {
+    color-scheme: light;
+    color: #171717;
+    font: 16px/1.5 system-ui, sans-serif;
+}
+
+.christmas-lead-dialog {
+    box-sizing: border-box;
+    width: min(94vw, 520px);
+    max-height: 90vh;
+    overflow: auto;
+    padding: 28px;
+    border: 1px solid #777;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.christmas-lead-dialog::backdrop {
+    background: rgba(0, 0, 0, .75);
+}
+
+.christmas-lead-page {
+    max-width: 520px;
+    margin: 40px auto;
+    padding: 0 20px;
+    background: #fff;
+}
+
+.christmas-lead-dialog *,
+.christmas-lead-page * {
+    box-sizing: border-box;
+}
+
+.christmas-lead-dialog h2,
+.christmas-lead-page h1 {
+    margin: 0 0 16px;
+    color: #171717;
+    font: 700 26px/1.2 system-ui, sans-serif;
+    letter-spacing: normal;
+}
+
+.christmas-lead-form label {
+    display: block;
+    margin: 12px 0 4px;
+    font-weight: 600;
+}
+
+.christmas-lead-form input:not([type="hidden"]) {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    padding: 8px 10px;
+    border: 1px solid #666;
+    border-radius: 4px;
+    background: #fff;
+    color: #171717;
+    font: inherit;
+}
+
+.christmas-lead-dialog p,
+.christmas-lead-page p {
+    margin: 16px 0;
+    color: #333;
+    font-size: 14px;
+}
+
+.christmas-lead-dialog a,
+.christmas-lead-page a {
+    color: #064b9b;
+    text-decoration: underline;
+}
+
+.christmas-lead-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.christmas-lead-actions button {
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid #222;
+    border-radius: 4px;
+    background: #ff850f;
+    color: #111;
+    cursor: pointer;
+    font: 700 15px/1.3 system-ui, sans-serif;
+}
+
+.christmas-lead-actions .christmas-lead-cancel {
+    background: #fff;
+}
+
+.christmas-lead-dialog :focus-visible,
+.christmas-lead-page :focus-visible {
+    outline: 3px solid #064b9b;
+    outline-offset: 2px;
+}
+
+.christmas-lead-error {
+    padding: 12px;
+    border-left: 4px solid #a00000;
+    background: #fff0f0;
+}
