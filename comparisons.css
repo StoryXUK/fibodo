@@ -9,7 +9,7 @@
 .cmp .cmp-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .cmp .cmp-card{background:#fff;border:1px solid var(--line);border-radius:var(--round);padding:30px;min-height:210px}
 .cmp .cmp-card .number{color:var(--accent-ink);font-weight:800;font-size:.75rem;letter-spacing:.08em}
-.cmp .cmp-card h3{font-size:1.4rem;margin:20px 0 10px}
+.cmp .cmp-card h2{font-size:1.4rem;margin:20px 0 10px}
 .cmp .cmp-card p{color:var(--muted);font-size:.95rem;margin:0}
 @media(max-width:900px){.cmp .cmp-hero-grid{grid-template-columns:1fr}.cmp .preview{max-width:600px}.cmp .cmp-cards,.cmp .sources{grid-template-columns:1fr 1fr}.cmp .cmp-cta{padding:42px;display:block}.cmp .cmp-cta .btn{margin-top:24px}}
 @media(max-width:600px){.cmp .cmp-hero{padding:56px 0}.cmp .cmp-metrics{grid-template-columns:1fr 1fr}.cmp .cmp-metric{padding:20px}.cmp .cmp-metric:last-child{grid-column:span 2;border-top:1px solid var(--line)}.cmp .cmp-section{padding:60px 0}.cmp .cmp-cards,.cmp .sources{grid-template-columns:1fr}.cmp .controls{display:grid}.cmp .count{margin-left:0}.cmp .search{min-width:0;width:100%;max-width:none}.cmp .cmp-cta{padding:30px}.cmp .comparison th:first-child,.cmp .comparison td:first-child{min-width:150px}.cmp .legend{gap:12px}}
