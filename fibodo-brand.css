@@ -161,8 +161,8 @@ a.card:hover{border-color:var(--ink);transform:translateY(-2px)}
 .compare thead th{font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;border-bottom:2px solid var(--ink)}
 .compare .yes{font-weight:800;color:var(--accent-ink)}
 .compare .no{color:#a1a59d}
-.compare .info-icon{display:inline-flex;align-items:center;justify-content:center;margin-left:6px;width:20px;height:20px;border-radius:50%;color:var(--accent-ink);text-decoration:none;font-size:1.05rem;line-height:1;vertical-align:middle}
-.compare .info-icon:hover{background:var(--accent-ink);color:#fff}
+.info-icon{display:inline-flex;align-items:center;justify-content:center;margin-left:6px;width:20px;height:20px;border-radius:50%;color:var(--accent-ink);text-decoration:none;font-size:1.05rem;line-height:1;vertical-align:middle}
+.info-icon:hover{background:var(--accent-ink);color:#fff}
 .compare tr.group th{text-align:left;background:rgba(0,0,0,.04);font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;scroll-margin-top:100px}
 .table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--round);background:#fff;padding:6px 12px}
 
