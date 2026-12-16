@@ -18,13 +18,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GALAXY Pricing | Gym &amp; Studio Plans | fibodo</title>
-<meta name="description" content="GALAXY plans for gyms, studios and clubs. Compare plan features, coach profiles and custom app options. All prices exclude VAT.">
+<meta name="description" content="GALAXY plans for gyms, studios and clubs. Compare plan features, coach profiles and white label app options. All prices include VAT.">
 <link rel="canonical" href="https://fibodo.com/products/galaxy-pricing.html">
 <link rel="icon" href="../images/favicon.ico">
 <link rel="stylesheet" href="../css/bootstrap/bootstrap-icons.min.css">
 <link rel="stylesheet" href="../fibodo-brand.css">
 <meta property="og:title" content="GALAXY Pricing">
-<meta property="og:description" content="GALAXY plans for gyms, studios and clubs. Compare plan features, coach profiles and custom app options. All prices exclude VAT.">
+<meta property="og:description" content="GALAXY plans for gyms, studios and clubs. Compare plan features, coach profiles and white label app options. All prices include VAT.">
 <meta property="og:url" content="https://fibodo.com/products/galaxy-pricing.html">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://fibodo.com/images/gym-owner.jpg">
@@ -40,7 +40,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "@id": "https://fibodo.com/products/galaxy-pricing.html#webpage",
    "url": "https://fibodo.com/products/galaxy-pricing.html",
    "name": "GALAXY Pricing | Gym & Studio Plans | fibodo",
-   "description": "GALAXY plans for gyms, studios and clubs. Compare plan features, coach profiles and custom app options. All prices are exclusive of VAT.",
+   "description": "GALAXY plans for gyms, studios and clubs. Compare plan features, coach profiles and white label app options. All prices include VAT.",
    "inLanguage": "en-GB",
    "isPartOf": {
     "@id": "https://fibodo.com/#website"
@@ -102,7 +102,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "price": "99.00",
       "priceCurrency": "GBP",
       "billingDuration": "P1M",
-      "valueAddedTaxIncluded": false
+      "valueAddedTaxIncluded": true
      }
     },
     {
@@ -116,7 +116,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "price": "149.00",
       "priceCurrency": "GBP",
       "billingDuration": "P1M",
-      "valueAddedTaxIncluded": false
+      "valueAddedTaxIncluded": true
      }
     },
     {
@@ -130,7 +130,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "price": "249.00",
       "priceCurrency": "GBP",
       "billingDuration": "P1M",
-      "valueAddedTaxIncluded": false
+      "valueAddedTaxIncluded": true
      }
     }
    ]
@@ -154,24 +154,67 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <p class="intro">Choose the GALAXY plan that fits your venue, then add coach profiles and facilities as you grow.</p>
 </section>
 <section class="wrap block">
-  <div class="plans">
-    <article class="plan"><span class="label">For your venue</span><h3>GALAXY</h3><p>Connected tools for your gym, studio or club.</p><p class="price">£99 <span>/month</span></p><ul><li>Facility manager</li><li>Bookings, payments, planner</li><li>CRM, marketing, messages</li><li>Website and free hosting</li><li><a href="../features/memberships.html">Memberships</a> and vouchers</li></ul><a class="btn outline" href="../contact-us.html">Book a demo</a></article>
-    <article class="plan featured"><span class="label">Grow your team</span><h3>GALAXY Grow</h3><p>Add 5 coach profiles to support your growing team.</p><p class="price">£149 <span>/month</span></p><ul><li>Everything in GALAXY</li><li>Staff manager</li><li>Branded <a href="../features/mobile-apps.html">client app</a></li><li>OnDemand library <a class="info-icon" href="#digital-data" aria-label="View digital data allowances" title="View digital data allowances">&#9432;</a>, live streaming and <a href="../features/analytics.html">analytics</a></li></ul><a class="btn" href="../contact-us.html">Book a demo</a></article>
-    <article class="plan"><span class="label">Expand your operation</span><h3>GALAXY Ultimate</h3><p>Add 10 coach profiles and manage multiple facilities.</p><p class="price">£249 <span>/month</span></p><ul><li>Everything in Grow</li><li>Custom app, fully branded</li><li>24/7 payments through your app</li><li>Multiple facilities</li></ul><a class="btn outline" href="../contact-us.html">Book a demo</a></article>
+  <fieldset class="billing-cycle" data-billing-selector hidden>
+  <legend>Billing period</legend>
+  <label><input type="radio" name="billing-period" value="monthly" checked> Monthly</label>
+  <label><input type="radio" name="billing-period" value="annual"> Annual — 12 months for the price of 10</label>
+</fieldset>
+<p class="billing-status" data-billing-status aria-live="polite"></p>
+<div class="plans">
+    <article class="plan"><span class="label">For your venue</span><h3>GALAXY</h3><p>Connected tools for your gym, studio or club.</p><p class="price"><strong data-monthly-price="99">£99</strong> <span data-billing-monthly="/month" data-billing-annual="/12 months">/month</span></p><ul><li>Facility manager</li><li>Bookings, payments, planner</li><li>CRM, marketing, messages</li><li>Website and free hosting</li><li><a href="../features/memberships.html">Memberships</a> and vouchers</li></ul><a class="btn outline" href="../contact-us.html">Buy now</a></article>
+    <article class="plan featured"><span class="label">Grow your team</span><h3>GALAXY Grow</h3><p>Add 5 coach profiles to support your growing team.</p><p class="price"><strong data-monthly-price="149">£149</strong> <span data-billing-monthly="/month" data-billing-annual="/12 months">/month</span></p><ul><li>Everything in GALAXY</li><li>Staff manager</li><li>Branded <a href="../features/mobile-apps.html">client app</a></li><li>OnDemand library <a class="info-icon" href="#digital-data" aria-label="View digital data allowances" title="View digital data allowances">&#9432;</a>, live streaming and <a href="../features/analytics.html">analytics</a></li></ul><a class="btn" href="../contact-us.html">Buy now</a></article>
+    <article class="plan"><span class="label">Expand your operation</span><h3>GALAXY Ultimate</h3><p>Add 10 coach profiles and manage multiple facilities.</p><p class="price"><strong data-monthly-price="249">£249</strong> <span data-billing-monthly="/month" data-billing-annual="/12 months">/month</span></p><ul><li>Everything in Grow</li><li>White Label App, fully branded</li><li>24/7 payments through your app</li><li>Multiple facilities</li></ul><a class="btn outline" href="../contact-us.html">Buy now</a></article>
   </div>
-  <p class="muted" style="margin-top:18px">All subscription prices are exclusive of VAT and are billed monthly.</p>
+  <p class="muted" style="margin-top:18px"><span data-billing-monthly="All subscription prices include VAT and are billed monthly." data-billing-annual="All subscription prices include VAT. Annual prices cover 12 months for the price of 10.">All subscription prices include VAT and are billed monthly.</span></p>
 </section>
 <section class="block tint"><div class="wrap two">
-  <div><p class="eyebrow">Compatible with all plans</p><h2>Custom app</h2><p class="intro">Your venue. Your brand. Your app. A custom-branded app for your customers.</p></div>
-  <div class="plan"><p class="price">£2,999 <span>one-off fee</span></p><p class="muted">Price excludes VAT.</p><a class="btn outline" href="../contact-us.html">Talk to us</a></div>
+  <div><p class="eyebrow">Included with GALAXY Ultimate</p><h2>White Label App</h2><p class="intro">Your venue. Your brand. Your app. Included with Ultimate or available as a paid add-on with GALAXY and GALAXY Grow.</p></div>
+  <div class="plan"><p class="price">£2,999 <span>one-off fee for GALAXY and Grow</span></p><p class="muted">Price includes VAT.</p><a class="btn outline" href="../contact-us.html">Talk to us</a></div>
 </div></section>
 <section class="wrap block">
   <div class="section-head"><p class="eyebrow">Compare plans</p><h2>What’s included in each GALAXY plan.</h2></div>
-  <div class="table-scroll"><table class="compare"><thead><tr><th>Features</th><th>GALAXY</th><th>Grow</th><th>Ultimate</th></tr></thead><tbody><tr><td>Facility manager</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Bookings and payments</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Planner and dynamic pricing</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>CRM and marketing</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Messages and financial reports</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Website and free hosting</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Memberships and vouchers</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Support</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Staff manager</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Branded client app</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>OnDemand library <a class="info-icon" href="#digital-data" aria-label="View digital data allowances" title="View digital data allowances">&#9432;</a></td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>HD live streaming</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Content manager</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Analytics</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr><tr><td>Custom app</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr><tr><td>24/7 payments through your app</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr><tr><td>Personal QR code for downloads</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr><tr><td>Additional coach profiles</td><td class="no">—</td><td>5</td><td>10</td></tr><tr><td>Multiple facilities</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr><tr class="group"><th colspan="4" id="digital-data">Digital data</th></tr><tr><td>VOD data storage</td><td>200 GB</td><td>200 GB</td><td>200 GB</td></tr><tr><td>VOD viewer hours</td><td>200 hours</td><td>200 hours</td><td>200 hours</td></tr><tr><td>Playlists</td><td>4</td><td>4</td><td>4</td></tr><tr><td>Live stream sessions / events</td><td>50 hours</td><td>50 hours</td><td>50 hours</td></tr><tr><td>Live stream resolution</td><td>1080p</td><td>1080p</td><td>1080p</td></tr></tbody></table></div>
+  <div class="table-scroll"><table class="compare"><thead><tr><th scope="col">Modules</th><th>GALAXY</th><th>Grow</th><th>Ultimate</th></tr></thead><tbody>
+<tr><td>AI</td><td>Coming soon</td><td>Coming soon</td><td>Coming soon</td></tr>
+<tr><td>Bookings</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Business App</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Business Profile</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Community</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>CRM</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Dynamic Pricing</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Facility Manager</td><td class="yes">✓</td><td class="yes">✓</td><td>Multiple Facilities</td></tr>
+<tr><td>Financials</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Marketing</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Memberships</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Messages</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Payments</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Planner</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Product Library</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Scheduling</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Security</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Help &amp; Support</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Vouchers</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Website &amp; Hosting</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Staff Management</td><td class="no">—</td><td>5 Profiles</td><td>10 Profiles</td></tr>
+<tr><td>Client Apps</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>OnDemand Library <a class="info-icon" href="#digital-data" aria-label="View digital data allowances" title="View digital data allowances">&#9432;</a></td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>HD Live Streaming</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Performance Centre</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Analytics</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+<tr><td>Lead Gen</td><td class="no">—</td><td class="no">—</td><td>Coming soon</td></tr>
+<tr><td>Rewards</td><td class="no">—</td><td class="no">—</td><td>Coming soon</td></tr>
+<tr><td>Store</td><td class="no">—</td><td class="no">—</td><td>Coming soon</td></tr>
+<tr><td>POS</td><td class="no">—</td><td class="no">—</td><td>Coming soon</td></tr>
+<tr><td>Integrations</td><td class="no">—</td><td class="no">—</td><td>Coming soon</td></tr>
+<tr><td>Subscriptions</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+<tr><td>White Label App</td><td>Paid add-on</td><td>Paid add-on</td><td class="yes">Included</td></tr>
+<tr><td>24/7 payments through your app</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+<tr><td>Personal QR code for downloads</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+<tr class="group"><th colspan="4" id="digital-data">Digital data</th></tr><tr><td>VOD data storage</td><td>200 GB</td><td>200 GB</td><td>200 GB</td></tr><tr><td>VOD viewer hours</td><td>200 hours</td><td>200 hours</td><td>200 hours</td></tr><tr><td>Playlists</td><td>4</td><td>4</td><td>4</td></tr><tr><td>Live stream sessions / events</td><td>50 hours</td><td>50 hours</td><td>50 hours</td></tr><tr><td>Live stream resolution</td><td>1080p</td><td>1080p</td><td>1080p</td></tr></tbody></table></div>
 </section>
 <section class="end"><div class="wrap"><div><h2>See GALAXY in action.</h2><p>Book a tailored walkthrough for your gym or studio.</p></div><a class="btn" href="../contact-us.html">Book a demo</a></div></section>
 </main>
 <footer data-site-footer></footer>
 <script src="../navigation.js"></script>
+<script src="../pricing-toggle.js"></script>
 <script src="../meta-pixel.js"></script></body>
 </html>

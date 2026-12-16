@@ -18,13 +18,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>fibodo Pricing | CORE, GALAXY, PULSAR &amp; ENTERPRISE</title>
-<meta name="description" content="Compare fibodo pricing for CORE, GALAXY and PULSAR. CORE prices include VAT; GALAXY and PULSAR prices exclude VAT.">
+<meta name="description" content="Compare fibodo pricing for CORE, GALAXY and PULSAR. CORE prices exclude VAT; GALAXY and PULSAR prices include VAT.">
 <link rel="canonical" href="https://fibodo.com/pricing.html">
 <link rel="icon" href="images/favicon.ico">
 <link rel="stylesheet" href="css/bootstrap/bootstrap-icons.min.css">
 <link rel="stylesheet" href="fibodo-brand.css">
 <meta property="og:title" content="fibodo Pricing">
-<meta property="og:description" content="Compare fibodo pricing for CORE, GALAXY and PULSAR. CORE prices include VAT; GALAXY and PULSAR prices exclude VAT.">
+<meta property="og:description" content="Compare fibodo pricing for CORE, GALAXY and PULSAR. CORE prices exclude VAT; GALAXY and PULSAR prices include VAT.">
 <meta property="og:url" content="https://fibodo.com/pricing.html">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://fibodo.com/images/gym-owner.jpg">
@@ -41,7 +41,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Do prices include VAT?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "CORE prices include VAT. GALAXY and PULSAR prices exclude VAT. Subscription plans are billed monthly."
+    "text": "CORE prices exclude VAT. GALAXY and PULSAR prices include VAT. Annual plans cover 12 months for the price of 10."
    }
   },
   {
@@ -57,7 +57,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
    "name": "Can I have my own branded app?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. A custom app is available with CORE (£2,399 one-off plus £25 per month, including VAT) or GALAXY (£2,999 one-off, excluding VAT)."
+    "text": "Yes. A White Label App is available with CORE (£2,399 one-off plus £25 per month, excluding VAT). It is included with GALAXY Ultimate or available with GALAXY and GALAXY Grow for £2,999 one-off, including VAT."
    }
   },
   {
@@ -83,20 +83,27 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <section class="wrap page-hero">
   <p class="eyebrow">Pricing</p>
   <h1>Start with the essentials. <em>Grow from there.</em></h1>
-  <p class="intro">Simple monthly plans for each fibodo product. CORE prices include VAT; GALAXY and PULSAR prices exclude VAT.</p>
+  <p class="intro">Compare plans for each fibodo product. CORE prices exclude VAT; GALAXY and PULSAR prices include VAT.</p>
 </section>
 <section class="wrap block">
-  <div class="chooser">
-    <a class="product-tile" data-product="core" href="products/core-pricing.html"><span class="swatch"></span><span class="body"><span class="name">CORE<small>by fibodo</small></span><span class="who">From £0</span><p>Free website and hosting, then £49, £99 or £149 a month including VAT.</p><span class="go">CORE pricing →</span></span></a>
-    <a class="product-tile" data-product="galaxy" href="products/galaxy-pricing.html"><span class="swatch"></span><span class="body"><span class="name">GALAXY<small>by fibodo</small></span><span class="who">From £99 / month</span><p>Plans for venues, growing teams and multi-facility operations.</p><span class="go">GALAXY pricing →</span></span></a>
-    <a class="product-tile" data-product="pulsar" href="products/pulsar-pricing.html"><span class="swatch"></span><span class="body"><span class="name">PULSAR<small>by fibodo</small></span><span class="who">From £179 / month</span><p>For creators and educators. Plans from £179 a month ex VAT.</p><span class="go">PULSAR pricing →</span></span></a>
+  <fieldset class="billing-cycle" data-billing-selector hidden>
+  <legend>Billing period</legend>
+  <label><input type="radio" name="billing-period" value="monthly" checked> Monthly</label>
+  <label><input type="radio" name="billing-period" value="annual"> Annual — 12 months for the price of 10</label>
+</fieldset>
+<p class="billing-status" data-billing-status aria-live="polite"></p>
+<div class="chooser">
+    <a class="product-tile" data-product="core" href="products/core-pricing.html"><span class="swatch"></span><span class="body"><span class="name">CORE<small>by fibodo</small></span><span class="who">From £0</span><p>Free website and hosting, then <span data-monthly-price="49">£49</span>, <span data-monthly-price="99">£99</span> or <span data-monthly-price="149">£149</span> <span data-billing-monthly="a month" data-billing-annual="per 12 months">a month</span> excluding VAT.</p><span class="go">CORE pricing →</span></span></a>
+    <a class="product-tile" data-product="galaxy" href="products/galaxy-pricing.html"><span class="swatch"></span><span class="body"><span class="name">GALAXY<small>by fibodo</small></span><span class="who">From <span data-monthly-price="99">£99</span> <span data-billing-monthly="/ month" data-billing-annual="/ 12 months">/ month</span></span><p>Plans for venues, growing teams and multi-facility operations.</p><span class="go">GALAXY pricing →</span></span></a>
+    <a class="product-tile" data-product="pulsar" href="products/pulsar-pricing.html"><span class="swatch"></span><span class="body"><span class="name">PULSAR<small>by fibodo</small></span><span class="who">From <span data-monthly-price="179">£179</span> <span data-billing-monthly="/ month" data-billing-annual="/ 12 months">/ month</span></span><p>For creators and educators. Plans from <span data-monthly-price="179">£179</span> <span data-billing-monthly="a month" data-billing-annual="per 12 months">a month</span> including VAT.</p><span class="go">PULSAR pricing →</span></span></a>
     <a class="product-tile" data-product="enterprise" href="products/enterprise-pricing.html"><span class="swatch"></span><span class="body"><span class="name">ENTERPRISE<small>by fibodo</small></span><span class="who">Coming 2027</span><p>For multi-site organisations. Talk to us about requirements.</p><span class="go">ENTERPRISE pricing →</span></span></a>
   </div>
 </section>
-<section class="wrap faq"><h2>Pricing questions</h2><details><summary>Do prices include VAT?</summary><p>CORE prices include VAT. GALAXY and PULSAR prices exclude VAT. Subscription plans are billed monthly.</p></details><details><summary>Can I start free?</summary><p>Yes. CORE Free includes a website, hosting and your own URL, free forever.</p></details><details><summary>Can I have my own branded app?</summary><p>Yes. A custom app is available with CORE (£2,399 one-off plus £25 per month, including VAT) or GALAXY (£2,999 one-off, excluding VAT).</p></details><details><summary>Not sure which plan fits?</summary><p>Book a demo and we’ll recommend the right product and plan.</p></details></section>
+<section class="wrap faq"><h2>Pricing questions</h2><details><summary>Do prices include VAT?</summary><p>CORE prices exclude VAT. GALAXY and PULSAR prices include VAT. Annual plans cover 12 months for the price of 10.</p></details><details><summary>Can I start free?</summary><p>Yes. CORE Free includes a website, hosting and your own URL, free forever.</p></details><details><summary>Can I have my own branded app?</summary><p>Yes. A White Label App is available with CORE (£2,399 one-off plus £25 per month, excluding VAT). It is included with GALAXY Ultimate or available with GALAXY and GALAXY Grow for £2,999 one-off, including VAT.</p></details><details><summary>Not sure which plan fits?</summary><p>Book a demo and we’ll recommend the right product and plan.</p></details></section>
 <section class="end"><div class="wrap"><div><h2>Need help choosing?</h2><p>Talk to the fibodo team.</p></div><a class="btn" href="contact-us.html">Talk to us</a></div></section>
 </main>
 <footer data-site-footer></footer>
 <script src="navigation.js"></script>
+<script src="pricing-toggle.js"></script>
 </body>
 </html>
