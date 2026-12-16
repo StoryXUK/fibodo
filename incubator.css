@@ -1,4 +1,4 @@
-.inc-hero{position:relative;min-height:680px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(8,16,27,.96) 0%,rgba(8,16,27,.87) 40%,rgba(8,16,27,.25) 100%),url("images/incubator/hero-entrepreneur.png") center 42%/cover}
+.inc-hero{position:relative;min-height:680px;display:flex;align-items:center;color:#fff;background:radial-gradient(ellipse at 85% 20%,#1b4e7a 0%,transparent 55%),linear-gradient(115deg,#08101b 0%,#102b48 65%,#153b5c 100%)}
 .inc-hero-content{padding-block:110px;position:relative}
 .inc-hero h1{max-width:740px;font-size:clamp(3.2rem,6vw,5.8rem);line-height:1.04;letter-spacing:-.065em;margin:0 0 24px;color:#fff}
 .inc-hero-content>p:not(.inc-kicker){max-width:650px;font-size:1.08rem;line-height:1.7;color:#e5eaf0}
@@ -44,5 +44,5 @@
 .inc-apply .inc-button{margin-top:12px}
 .inc-button:focus-visible{outline:3px solid #145798;outline-offset:3px}
 @media(max-width:900px){.inc-concepts{grid-template-columns:repeat(2,minmax(0,1fr))}.inc-pillars,.inc-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.inc-partnership{gap:36px}}
-@media(max-width:700px){.inc-hero{min-height:0;background-position:60% center}.inc-hero-content{padding-block:90px}.inc-section{padding:70px 0}.inc-concepts,.inc-partnership{grid-template-columns:1fr}.inc-belief{padding:80px 0}.inc-partnership img{height:270px}}
+@media(max-width:700px){.inc-hero{min-height:0}.inc-hero-content{padding-block:90px}.inc-section{padding:70px 0}.inc-concepts,.inc-partnership{grid-template-columns:1fr}.inc-belief{padding:80px 0}.inc-partnership img{height:270px}}
 @media(max-width:420px){.inc-pillars,.inc-steps{grid-template-columns:1fr}.inc-actions{align-items:stretch;flex-direction:column}.inc-concept img{height:200px}}
