@@ -24,7 +24,7 @@
     const here=new URL(location.href);const norm=p=>p.replace(/index\.html$/,'').replace(/\/$/,'');
     const isHere=a=>{const u=new URL(a.href,location.href);return u.origin===here.origin&&norm(u.pathname)===norm(here.pathname)};
     mount.querySelectorAll('.nav-links a').forEach(a=>{if(isHere(a))a.setAttribute('aria-current','page')});
-    mount.querySelectorAll('.nav-links>li[data-group]').forEach(li=>{if(li.querySelector('.mega a[aria-current]'))li.querySelector('button').style.boxShadow='inset 0 -3px 0 var(--accent)'});
+    mount.querySelectorAll('.nav-links>li[data-group]').forEach(li=>{if(li.querySelector('.mega a[aria-current]'))li.querySelector('button').dataset.current='true'});
 
     const set=(t,open)=>{document.getElementById(t.getAttribute('aria-controls')).hidden=!open;t.setAttribute('aria-expanded',String(open))};
     const closeAll=except=>triggers.forEach(t=>{if(t!==except)set(t,false)});
