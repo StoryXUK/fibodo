@@ -38,17 +38,22 @@ if ($method === 'POST') {
         http_response_code(422);
         $error = 'Please provide a valid name, business, email and phone number.';
     } else {
-        $recipient = getenv('CHRISTMAS_OFFER_LEAD_EMAIL');
-        if (!is_string($recipient) || !filter_var($recipient, FILTER_VALIDATE_EMAIL) ||
-            !preg_match('/@[^@]+\.[^@]+$/', $recipient)) {
-            error_log('Christmas offer lead recipient is not configured with a complete email address.');
+        $recipient = 'matt.ibbs@fibodo.com';
+        $subject = strtoupper($offer) . ' Christmas offer enquiry';
+        $body = "Christmas offer: " . strtoupper($offer) . "\n\nName: {$fields['name']}\nBusiness: {$fields['business']}\nEmail: {$fields['email']}\nPhone: {$fields['phone']}\n";
+        $headers = "From: fibodo <noreply@fibodo.com>\r\nContent-Type: text/plain; charset=UTF-8\r\n";
+        if (!function_exists('mail')) {
+            error_log('Christmas offer lead email: PHP mail() is unavailable.');
             http_response_code(503);
             $error = 'Sorry, we cannot send your enquiry right now. Please try again later.';
         } else {
-            $subject = strtoupper($offer) . ' Christmas offer enquiry';
-            $body = "New {$subject}\n\nName: {$fields['name']}\nBusiness: {$fields['business']}\nEmail: {$fields['email']}\nPhone: {$fields['phone']}\n";
-            $headers = "From: fibodo <noreply@fibodo.com>\r\nContent-Type: text/plain; charset=UTF-8\r\n";
-            if (mail($recipient, $subject, $body, $headers)) {
+            try {
+                $sent = mail($recipient, $subject, $body, $headers);
+            } catch (\Throwable $exception) {
+                error_log('Christmas offer lead email failed: ' . $exception->getMessage());
+                $sent = false;
+            }
+            if ($sent) {
                 header('Location: ' . $offers[$offer], true, 303);
                 exit;
             }

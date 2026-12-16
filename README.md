@@ -31,6 +31,6 @@ python3 -m http.server 8000
 
 Campaign and app pages (`offer/`, `landing_pages/`, `prizedraw/`, `login`, `register`, `switch`, `active-net`, `operators`, `suppliers`) are kept but excluded from `sitemap.xml` and `robots.txt`.
 
-The CORE and GALAXY Christmas offer lead form requires PHP and a working PHP mail transport. Configure the web server's `CHRISTMAS_OFFER_LEAD_EMAIL` environment variable as `matt.ibbs@fibodo.com` before deployment. Until configured, submissions show an error and do not proceed to signup. PHP's `mail()` acceptance does not guarantee delivery.
+The CORE and GALAXY Christmas offer lead form sends to `matt.ibbs@fibodo.com` using PHP's `mail()` function. On cPanel, deploy the handler and landing pages together, enable PHP and `mail()`, and ensure the server mail transport accepts `noreply@fibodo.com` as a sender. Check cPanel mail logs and inbox delivery after deployment; `mail()` acceptance does not guarantee delivery. If mail is unavailable or rejected, the form displays an error and does not proceed to signup.
 
 Retired URLs are redirected in `_redirects` (301). Regenerate `sitemap.xml` when pages are added or removed.
