@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__ . '/lead-delivery.php';
 
 $offers = [
     'core' => 'https://web.fibodo.com/signup/information/?app=c2&p=2026-christmas-offer',
@@ -19,6 +20,7 @@ if ($method !== 'GET' && $method !== 'POST') {
 
 $fields = ['name' => '', 'business' => '', 'email' => '', 'phone' => ''];
 $error = '';
+$partial = false;
 if ($method === 'POST') {
     foreach ($fields as $key => $_) {
         $value = $_POST[$key] ?? '';
@@ -42,22 +44,19 @@ if ($method === 'POST') {
         $subject = strtoupper($offer) . ' Christmas offer enquiry';
         $body = "Christmas offer: " . strtoupper($offer) . "\n\nName: {$fields['name']}\nBusiness: {$fields['business']}\nEmail: {$fields['email']}\nPhone: {$fields['phone']}\n";
         $headers = "From: fibodo <noreply@fibodo.com>\r\nContent-Type: text/plain; charset=UTF-8\r\n";
-        if (!function_exists('mail')) {
-            error_log('Christmas offer lead email: PHP mail() is unavailable.');
+        $result = fibodo_mail_then_sheet($recipient, $subject, $body, $headers, fibodo_christmas_fields($offer, $fields));
+        if ($result === 'ok') {
+            header('Location: ' . $offers[$offer], true, 303);
+            exit;
+        }
+        if ($result === 'unavailable') {
             http_response_code(503);
             $error = 'Sorry, we cannot send your enquiry right now. Please try again later.';
+        } elseif ($result === 'sheet_unconfirmed') {
+            http_response_code(502);
+            $partial = true;
+            $error = 'Your enquiry was accepted for email, but we could not confirm that it was saved. Please do not resubmit. You can continue to the offer or contact us for help.';
         } else {
-            try {
-                $sent = mail($recipient, $subject, $body, $headers);
-            } catch (\Throwable $exception) {
-                error_log('Christmas offer lead email failed: ' . $exception->getMessage());
-                $sent = false;
-            }
-            if ($sent) {
-                header('Location: ' . $offers[$offer], true, 303);
-                exit;
-            }
-            error_log('Christmas offer lead email could not be sent.');
             http_response_code(502);
             $error = 'Sorry, we could not send your enquiry. Please try again later.';
         }
@@ -82,6 +81,9 @@ header('Cache-Control: no-store');
     <main>
         <h1>Claim your Christmas offer</h1>
         <?php if ($error !== ''): ?><p class="christmas-lead-error" role="alert"><?= h($error) ?></p><?php endif; ?>
+        <?php if ($partial): ?>
+        <p><a href="<?= h($offers[$offer]) ?>">Continue to the offer</a> or <a href="contact-us.html">contact us</a>.</p>
+        <?php else: ?>
         <form class="christmas-lead-form" action="christmas-offer-lead.php" method="post">
             <input type="hidden" name="offer" value="<?= h($offer) ?>">
             <label for="lead-name">Name</label>
@@ -95,6 +97,7 @@ header('Cache-Control: no-store');
             <p>We’ll use your details to respond to your offer enquiry. See our <a href="privacy-policy.html">privacy policy</a>.</p>
             <div class="christmas-lead-actions"><button type="submit">Claim Christmas offer</button></div>
         </form>
+        <?php endif; ?>
     </main>
 </body>
 </html>

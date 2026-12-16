@@ -1,5 +1,5 @@
 (() => {
-            const endpoint = 'https://script.google.com/macros/s/AKfycbzenIn_E-pbUw4fqXVHUr-NQ2B7yLYJNNbPZY0Kk_Na3_Id1W1o0aJEiv5Ev7GptF7i/exec';
+            const endpoint = '../galaxy-app-enquiry.php';
             const dialog = document.getElementById('ticket-dialog');
             let previousFocus;
             const close = () => dialog.close();
@@ -11,21 +11,26 @@
             if (document.readyState === 'complete') show(); else window.addEventListener('load', show, { once: true });
             document.querySelectorAll('.ticket-form').forEach(form => {
                 form.addEventListener('submit', async event => {
-                    event.preventDefault(); if (form.dataset.busy === 'true' || !form.reportValidity()) return;
+                    event.preventDefault(); if (form.dataset.busy === 'true' || form.dataset.submitted === 'true' || form.dataset.unconfirmed === 'true' || !form.reportValidity()) return;
                     const status = form.querySelector('.ticket-status'); const button = form.querySelector('[type=submit]');
                     form.dataset.busy = 'true'; form.setAttribute('aria-busy', 'true'); button.disabled = true; status.textContent = 'Sending your request…';
                     const payload = new URLSearchParams(new FormData(form)); payload.set('source', form.dataset.source);
-                    const controller = new AbortController(); const timeout = setTimeout(() => controller.abort(), 30000);
+                    const controller = new AbortController(); const timeout = setTimeout(() => controller.abort(), 95000);
                     try {
                         const response = await fetch(endpoint, { method: 'POST', body: payload, signal: controller.signal, credentials: 'omit', redirect: 'follow' });
-                        if (!response.ok) throw new Error('Request failed');
                         const result = await response.json();
-                        if (result.success !== true) throw new Error(result.message || 'Unable to save your request.');
+                        if (!response.ok || result.success !== true) {
+                            status.textContent = result.message || 'We couldn’t confirm your request. Please contact sales@fibodo.com before retrying, as it may already have been received.';
+                            button.disabled = result.retryable !== true;
+                            if (button.disabled) form.dataset.unconfirmed = 'true';
+                            return;
+                        }
                         status.textContent = 'Thank you. Your request has been received. Our team will be in touch to help you claim your free app.';
                         form.reset(); form.dataset.submitted = 'true'; button.textContent = 'Thank you — request received ✓'; status.classList.add('ticket-success');
                     } catch (error) {
                         status.textContent = 'We couldn’t confirm your request. Please contact sales@fibodo.com before retrying, as it may already have been received.';
-                        button.disabled = false; form.dataset.busy = 'false';
+                        button.disabled = true;
+                        form.dataset.unconfirmed = 'true';
                     } finally { clearTimeout(timeout); form.dataset.busy = 'false'; form.setAttribute('aria-busy', 'false'); }
                 });
             });
