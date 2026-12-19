@@ -41,6 +41,6 @@ The CORE and GALAXY Christmas offer pages link directly to their respective sign
 
 Partner offers, prize draws and meeting preferences continue to use their existing receivers first, then the new sheet; the previously closed fibodo offer and prize-draw forms send only to the new sheet. The original receiver URLs remain configured in `offer/config.js`, `prizedraw/prize-draw-config.js` and `script.js`. Keep participant notices and sheet access consistent with the authorised terms. Prize-draw retries after an unconfirmed original receiver use the same entry ID; after an uncertain new-sheet submission the user is told not to resubmit. The original prize-draw `Code.gs` in this repository does not include `ciclozone`, `nfce-active-iq`, `our-corz` or `independent-gyms`: verify and update its deployed allowlist before relying on those four forms.
 
-Run `php scripts/test-lead-delivery.php` and `php scripts/test-partner-submission.php` for mocked checks; these do not submit live entries.
+Run `php scripts/test-lead-delivery.php`, `php scripts/test-partner-submission.php` and `php scripts/test-contact-enquiry.php` for mocked checks; these do not submit live entries. Deploy `contact-enquiry-handler.php` alongside `contact-enquiry.php`.
 
 Retired URLs are redirected in `_redirects` (301). Regenerate `sitemap.xml` when pages are added or removed.
