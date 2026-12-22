@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{{partnerName}} × fibodo | Partner page review draft</title>
+  <meta name="description" content="Review draft of the {{partnerName}} and fibodo education partner landing page.">
+  <meta property="og:title" content="{{partnerName}} × fibodo | Partner page review draft">
+  <meta property="og:description" content="A review draft for the {{partnerName}} and fibodo partnership.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../images/favicon.ico">
+  <link rel="stylesheet" href="../css/bootstrap/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../fibodo-brand.css">
+  <link rel="stylesheet" href="partner.css">
+</head>
+<body class="education-page">
+  <a class="education-skip" href="#main">Skip to content</a>
+  <div class="education-review" role="note"><strong>Review draft — not for publication.</strong> Offer, product features and signup routes are awaiting approval.</div>
+  <header class="education-header">
+    <div class="education-wrap education-header-inner">
+      <div class="education-brands">
+        <a href="../products/core.html" aria-label="CORE by fibodo"><img src="../sectors/images/logo.svg" alt="CORE by fibodo" width="160" height="50"></a>
+        <span class="education-divider" aria-hidden="true"></span>
+        <img src="../sectors/images/study-active-logo.png" alt="{{partnerName}}" width="1593" height="612">
+      </div>
+      <a class="education-header-link" href="#faq">Questions before you start?</a>
+    </div>
+  </header>
+  <div id="core-navigation" data-root="../" hidden></div>
+  <main id="main">
+    <section class="education-hero" id="hero">
+      <div class="education-wrap education-hero-grid">
+        <div>
+          <p class="education-eyebrow">{{partnerName}} × fibodo</p>
+          <h1>Your business. Your website. <em>Completely free.</em></h1>
+          <p class="education-lead">A polished online home that helps customers find you, understand what you do and take the next step — without website or hosting fees. As a {{partnerName}} learner or graduate, you can start building your business today with {{freeProductName}}.</p>
+          <div class="education-actions"><button class="education-button" disabled>Build my free website</button><a class="education-text-link" href="#fibodo-free">See what’s included ↓</a></div>
+          <p class="education-pending">Signup route awaiting approval.</p>
+        </div>
+        <aside class="education-offer" aria-label="{{partnerName}} offer under review">
+          <p class="education-offer-eyebrow">Your exclusive {{partnerName}} offer</p>
+          <h2>Upgrade within {{upgradeWindowDays}} days to claim your exclusive offer.</h2>
+          <div class="education-price"><span>{{paidProductName}}</span><strong>£{{offerMonthlyPrice}}<small>/month</small></strong><span>Normally £{{standardMonthlyPrice}}/month</span></div>
+          <p class="education-saving">Save £{{firstYearSaving}} in your first year</p>
+          <p class="education-offer-note">Offer terms awaiting approval.</p>
+          <a class="education-offer-link" href="#learning-to-earning">Learn more →</a>
+        </aside>
+      </div>
+    </section>
+    <section class="education-benefits" id="benefits" aria-label="{{freeProductName}} highlights">
+      <div class="education-wrap"><ul><li>Free to publish</li><li>Free hosting for life</li><li>No coding required</li><li>Made for fitness professionals</li><li>Easy to set up</li></ul></div>
+    </section>
+
+    <section class="education-section" id="fibodo-free">
+      <div class="education-wrap">
+        <div class="education-section-head"><p class="education-eyebrow">Everything you need to be seen</p><h2>Your qualification is the beginning. Now build the business around it.</h2><p>As a {{partnerName}} learner or graduate, you can access CORE by fibodo with exclusive partner benefits, giving you the professional tools to get visible, get booked, get paid and start building your business.</p></div>
+        <div class="education-bento">
+          <article class="education-tile education-tile-feature"><span class="education-tile-num">01</span><h3>Your own beautiful website</h3><p>A professional, mobile-friendly home for your story, services and contact details — ready to share with confidence.</p><div class="education-demo" aria-label="Illustrative website design"><div class="education-demo-bar">● ● ● <span>yourbusiness.findbookdo.com</span></div><div class="education-demo-body"><img src="../images/redesign/hero-girl-premium-studio.jpg" alt="" width="1086" height="1448" loading="lazy"><div><small>STUDIO/ONE</small><strong>Move well.<br>Feel stronger.</strong><span>Personal coaching and small-group movement.</span></div></div></div></article>
+          <article class="education-tile"><span class="education-tile-num">02</span><h3>Hosting included</h3><p>Publish your website and keep it online without a website hosting subscription.</p></article>
+          <article class="education-tile"><span class="education-tile-num">03</span><h3>A bespoke URL</h3><p>Your own memorable findbookdo.com address, easy to share.</p></article>
+          <article class="education-tile"><span class="education-tile-num">04</span><h3>Showcase your services</h3><p>Explain what you offer and help the right customers choose you.</p></article>
+          <article class="education-tile"><span class="education-tile-num">05</span><h3>News and blog</h3><p>Share advice, updates and useful content with your audience.</p></article>
+          <article class="education-tile"><span class="education-tile-num">06</span><h3>Social connectivity</h3><p>Bring your social profiles and contact links together.</p></article>
+          <article class="education-tile"><span class="education-tile-num">07</span><h3>Get discovered</h3><p>Give your business a listing on findbookdo.com.</p></article>
+          <article class="education-tile"><span class="education-tile-num">08</span><h3>Room to grow</h3><p>Add bookings, payments and business tools only when the time is right.</p></article>
+        </div>
+        <div class="education-section-action"><button class="education-button" disabled>Build my free website</button><span class="education-pending">Signup route awaiting approval.</span></div>
+      </div>
+    </section>
+
+    <section class="education-section education-pale" id="learning-to-earning">
+      <div class="education-wrap">
+        <div class="education-story">
+          <figure class="education-photo"><img src="../images/redesign/pt-trx.jpg" alt="A trainer coaching a client in a gym" width="1122" height="1402" loading="lazy"><figcaption>World-class fitness education meets professional business infrastructure.</figcaption></figure>
+          <div><p class="education-eyebrow">Why {{partnerName}} × fibodo</p><h2>From learning to earning.</h2><p class="education-lead">Becoming qualified shouldn’t mean being left on your own to work out the commercial side of your career.</p><div class="education-partners"><article><h3>{{partnerName}}</h3><p>Education, technical knowledge, career support and a trusted learner journey.</p></article><article><h3>CORE by fibodo</h3><p>Bookings, payments, clients, services and the tools to operate with confidence.</p></article></div></div>
+        </div>
+        <div class="education-journey"><h2>Your route from qualification to first booking.</h2><ol class="education-steps">
+          <li><span>01</span><h3>Sign up for free</h3><p>Create your {{freeProductName}} website, branded address, blog and business listing, then publish with free hosting for life.</p></li>
+          <li><span>02</span><h3>Upgrade and save</h3><p>Upgrade within {{upgradeWindowDays}} days to claim {{paidProductName}} for £{{offerMonthlyPrice}} per month instead of £{{standardMonthlyPrice}}, saving £{{firstYearSaving}} in your first year.</p></li>
+          <li><span>03</span><h3>Build your business</h3><p>Use bookings, payments, client management, memberships and connected tools to grow your business.</p></li>
+        </ol></div>
+        <aside class="education-offer education-offer-wide" aria-label="{{partnerName}} offer under review"><div><p class="education-offer-eyebrow">Your exclusive {{partnerName}} offer</p><h2>Upgrade within {{upgradeWindowDays}} days to claim your exclusive offer.</h2></div><div class="education-price"><span>{{paidProductName}}</span><strong>£{{offerMonthlyPrice}}<small>/month</small></strong><span>Normally £{{standardMonthlyPrice}}/month</span></div><div><p class="education-saving">Save £{{firstYearSaving}} in your first year</p><p class="education-offer-note">Offer terms awaiting approval.</p><a class="education-offer-link" href="#learning-to-earning">Learn more →</a></div></aside>
+      </div>
+    </section>
+
+    <section class="education-section education-dark" id="connected-platform">
+      <div class="education-wrap">
+        <div class="education-section-head"><p class="education-eyebrow">One connected platform</p><h2>You’ve started your career. {{paidProductName}} future-proofs your business.</h2><p>For independent coaches, trainers, instructors and their clients.</p></div>
+        <div class="education-benefit-cards">
+          <article><span>01</span><h3>Save time</h3><p>Keep your business moving. Bring clients, bookings and payments together so you can see what’s happening across your business.</p></article>
+          <article><span>02</span><h3>Save money</h3><p>Make every session work harder. Connect personal training, small groups and OnDemand, organise your schedule and make it easier for clients to book.</p></article>
+          <article><span>03</span><h3>Increase revenue</h3><p>Keep your clients close. Keep them coming back. Give clients one place to book their next session, manage their performance and stay connected.</p></article>
+        </div>
+        <p class="education-trust">Built around your business. <span>Apps · Integrations · Security</span></p>
+        <aside class="education-offer education-offer-wide" aria-label="{{partnerName}} offer under review"><div><p class="education-offer-eyebrow">Your exclusive {{partnerName}} offer</p><h2>Upgrade within {{upgradeWindowDays}} days to claim your exclusive offer.</h2></div><div class="education-price"><span>{{paidProductName}}</span><strong>£{{offerMonthlyPrice}}<small>/month</small></strong><span>Normally £{{standardMonthlyPrice}}/month</span></div><div><p class="education-saving">Save £{{firstYearSaving}} in your first year</p><p class="education-offer-note">Offer terms awaiting approval.</p><a class="education-offer-link" href="#learning-to-earning">Learn more →</a></div></aside>
+      </div>
+    </section>
+
+    <section class="education-section" id="core-grow">
+      <div class="education-wrap">
+        <div class="education-section-head"><p class="education-eyebrow">Included with {{paidProductName}}</p><h2>More ways to connect. More ways to grow.</h2><p>{{paidProductName}} combines bookings, payments and day-to-day business management with tools that help clients stay connected between sessions. {{partnerName}} learners and graduates can access the full package for £{{offerMonthlyPrice}} per month through their exclusive partner offer.</p><p class="education-review-inline">Package features and offer terms are subject to approval.</p></div>
+        <div class="education-feature-grid">
+          <article class="education-feature-highlight"><span class="education-tile-num">Client experience</span><h3>Client App</h3><p>Give clients a mobile-first place to find your business, book, buy and stay connected.</p></article>
+          <article><h3>Bookings &amp; payments</h3><p>Let clients book and pay online.</p></article><article><h3>Planner &amp; dynamic pricing</h3><p>Control availability and adjust prices.</p></article><article><h3>CRM &amp; marketing</h3><p>Manage relationships and encourage repeat business.</p></article><article><h3>Messages &amp; financial reports</h3><p>Keep communication and income organised.</p></article><article><h3>Website &amp; hosting</h3><p>Keep your online home connected to your services.</p></article><article><h3>Memberships &amp; vouchers</h3><p>Create more flexible ways for clients to buy.</p></article><article><h3>OnDemand library</h3><p>Publish videos, playlists and programmes for clients to access in their own time.</p></article><article><h3>Performance Centre</h3><p>Provide personalised workouts and meal plans, then track each client’s progress.</p></article><article><h3>HD live streaming</h3><p>Deliver high-quality live sessions online and connect with clients wherever they are.</p></article><article><h3>Analytics</h3><p>Review business performance and use clear insights to inform your next steps.</p></article>
+        </div>
+        <aside class="education-offer education-offer-wide" aria-label="{{partnerName}} offer under review"><div><p class="education-offer-eyebrow">Your exclusive {{partnerName}} offer</p><h2>Upgrade within {{upgradeWindowDays}} days to claim your exclusive offer.</h2></div><div class="education-price"><span>{{paidProductName}}</span><strong>£{{offerMonthlyPrice}}<small>/month</small></strong><span>Normally £{{standardMonthlyPrice}}/month</span></div><div><p class="education-saving">Save £{{firstYearSaving}} in your first year</p><p class="education-offer-note">Offer terms awaiting approval.</p><a class="education-offer-link" href="#learning-to-earning">Learn more →</a></div></aside>
+      </div>
+    </section>
+
+    <section class="education-section education-app" id="client-app">
+      <div class="education-wrap education-app-grid"><div><p class="education-eyebrow">Your exclusive educator offer</p><h2>Put your business in your clients’ pockets.</h2><p class="education-lead">Upgrade to {{paidProductName}} and give your clients a professional app-based experience. {{paidProductName}} adds bookings, payments and business management alongside additional client features.</p><ul class="education-app-list"><li><strong>Live scheduling</strong> View real-time availability and book sessions.</li><li><strong>Easy rescheduling</strong> Manage and move appointments when plans change.</li><li><strong>Memberships &amp; packs</strong> Buy memberships or session bundles, or redeem vouchers.</li><li><strong>Secure payments</strong> Complete transactions directly within the app.</li><li><strong>OnDemand &amp; Performance Centre</strong> Keep clients connected between sessions.</li></ul><button class="education-button education-button-light" disabled>Claim my exclusive offer</button><p class="education-pending education-pending-light">Upgrade route and app inclusion awaiting approval.</p></div><div class="education-app-panel"><p>One place for your clients.</p><span>Book · Connect · Grow</span></div></div>
+    </section>
+
+    <section class="education-section education-pale" id="getting-started"><div class="education-wrap"><div class="education-section-head"><p class="education-eyebrow">Built to get you moving</p><h2>From qualified to ready for business.</h2><p>fibodo gives you one place to establish, organise and future-proof your business, so you can focus on coaching and growing your client base.</p></div><ol class="education-steps"><li><span>01</span><h3>Sign up for free</h3><p>Build and publish your professional website with {{freeProductName}}.</p></li><li><span>02</span><h3>Upgrade and save</h3><p>Claim {{paidProductName}} for £{{offerMonthlyPrice}} per month when you upgrade within {{upgradeWindowDays}} days.</p></li><li><span>03</span><h3>Build your business</h3><p>Start taking bookings, accepting payments and growing your client base.</p></li></ol></div></section>
+
+    <section class="education-section education-conversion" id="exclusive-offer"><div class="education-wrap education-hero-grid"><div><p class="education-eyebrow">Ready for the next step?</p><h2>You’ve built the skills. Now build the career around them.</h2><p class="education-lead">Start building your business today with {{freeProductName}}. Get visible, establish your professional online presence and unlock powerful business tools when you’re ready to grow.</p><button class="education-button education-button-light" disabled>Get started for free</button><p class="education-pending education-pending-light">No website or hosting fees. Signup route awaiting approval.</p></div><aside class="education-offer" aria-label="{{partnerName}} offer under review"><p class="education-offer-eyebrow">Your exclusive {{partnerName}} offer</p><h2>Upgrade within {{upgradeWindowDays}} days to claim your exclusive offer.</h2><div class="education-price"><span>{{paidProductName}}</span><strong>£{{offerMonthlyPrice}}<small>/month</small></strong><span>Normally £{{standardMonthlyPrice}}/month</span></div><p class="education-saving">Save £{{firstYearSaving}} in your first year</p><p class="education-offer-note">Offer terms awaiting approval.</p><button class="education-button education-button-light" disabled>Claim my offer</button><p class="education-offer-note">Upgrade route awaiting approval.</p><a class="education-offer-link" href="#learning-to-earning">Learn more →</a></aside></div></section>
+
+    <section class="education-section" id="faq"><div class="education-wrap education-faq"><div class="education-section-head"><p class="education-eyebrow">Questions before you start?</p><h2>A few things business owners usually ask.</h2></div><div>
+      <details><summary>Is {{freeProductName}} really free?</summary><p>Yes. You can create and publish your professional business website without website or hosting subscription fees, and continue using {{freeProductName}} without upgrading.</p></details>
+      <details><summary>What do I get with {{freeProductName}}?</summary><p>A professional website, branded findbookdo.com address, news and blog area, social and contact links, free hosting for life and a findbookdo.com business listing.</p></details>
+      <details><summary>Do I have to upgrade to {{paidProductName}}?</summary><p>No. {{paidProductName}} is an optional upgrade if you want bookings, payments and additional business management tools.</p></details>
+      <details><summary>Can {{paidProductName}} grow with my business?</summary><p>Yes. {{paidProductName}} is designed to support your business as you develop your services and client base.</p></details>
+    </div><p class="education-review-inline">Free and {{paidProductName}} features are shown for review and require confirmation before publication.</p><p>For questions about this draft, <a href="../contact-us.html">contact the fibodo team</a>.</p></div></section>
+  </main>
+  <footer data-site-footer></footer>
+  <script src="../navigation.js"></script>
+</body>
+</html>

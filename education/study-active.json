@@ -1,0 +1,13 @@
+{
+  "template": "study-active.template",
+  "output": "study-active.html",
+  "partnerName": "Study Active",
+  "freeProductName": "fibodo Free",
+  "paidProductName": "CORE Grow",
+  "offerMonthlyPrice": 25,
+  "standardMonthlyPrice": 99,
+  "firstYearSaving": 888,
+  "upgradeWindowDays": 30,
+  "freeSignupUrl": null,
+  "growSignupUrl": null
+}
