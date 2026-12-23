@@ -11,7 +11,6 @@
 .education-page .education-skip { position: absolute; top: -100px; left: 16px; z-index: 20; padding: 12px; background: #fff; color: #031b50; }
 .education-page .education-skip:focus { top: 8px; }
 .education-page :is(a, button, summary):focus-visible { outline: 3px solid #f47e32; outline-offset: 4px; }
-.education-page .education-review { padding: 10px 24px; text-align: center; background: #fff1c9; color: #533500; font-size: .88rem; }
 .education-page .education-header { background: #fff; border-bottom: 1px solid #e1e9f2; }
 .education-page .education-header-inner { min-height: 92px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
 .education-page .education-brands { display: flex; align-items: center; gap: 20px; min-width: 0; }
@@ -27,7 +26,7 @@
 .education-page main h3 { font-size: 1.2rem; line-height: 1.2; margin: 0 0 10px; }
 .education-page main p { margin-top: 0; }
 .education-page .education-eyebrow { color: var(--education-blue); font-size: .76rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 16px; }
-.education-page .education-lead, .education-page .education-section-head > p:not(.education-eyebrow):not(.education-review-inline) { font-size: clamp(1.05rem, 1.3vw, 1.2rem); line-height: 1.65; color: #4a5a70; max-width: 680px; }
+.education-page .education-lead, .education-page .education-section-head > p:not(.education-eyebrow) { font-size: clamp(1.05rem, 1.3vw, 1.2rem); line-height: 1.65; color: #4a5a70; max-width: 680px; }
 .education-page .education-hero { padding: 78px 0 82px; background: linear-gradient(135deg, #f1fbfd, #fff 58%); }
 .education-page .education-hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(300px, .75fr); align-items: center; gap: clamp(32px, 6vw, 90px); }
 .education-page .education-hero h1 em { color: var(--education-blue); font-style: normal; }
@@ -35,6 +34,7 @@
 .education-page .education-button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; border: 0; border-radius: 9px; padding: 13px 20px; font: inherit; font-weight: 750; background: var(--education-navy); color: #fff; }
 .education-page .education-button:disabled { opacity: .7; cursor: not-allowed; }
 .education-page .education-button-light { background: #fff; color: #092763; }
+.education-page .education-offer .education-button { display: flex; width: fit-content; }
 .education-page .education-text-link { color: var(--education-blue); font-weight: 750; text-decoration: none; }
 .education-page .education-pending { margin: 12px 0 0; font-size: .85rem; color: #53647b; }
 .education-page .education-pending-light { color: #e5f4fa; }
@@ -46,7 +46,6 @@
 .education-page .education-price strong { font-size: 3.6rem; line-height: 1.1; color: #fff; letter-spacing: -.06em; }
 .education-page .education-price small { font-size: 1rem; letter-spacing: 0; }
 .education-page .education-saving { display: inline-block; margin: 18px 0 10px; padding: 8px 12px; border-radius: 6px; background: var(--education-cyan); color: #031b50; font-size: .76rem; font-weight: 850; letter-spacing: .05em; text-transform: uppercase; }
-.education-page .education-offer-note { color: #e2effd; font-size: .83rem; margin-bottom: 10px; }
 .education-page .education-offer-link { display: inline-flex; min-height: 44px; align-items: center; color: #fff; font-weight: 750; text-underline-offset: 4px; }
 .education-page .education-offer-wide { margin-top: 50px; display: grid; grid-template-columns: 1.3fr .7fr 1fr; gap: 25px; align-items: center; }
 .education-page .education-offer-wide h2 { margin-bottom: 0; }
@@ -72,7 +71,6 @@
 .education-page .education-demo-body strong { font-size: clamp(1.2rem, 2.2vw, 1.8rem); line-height: 1.04; letter-spacing: -.04em; }
 .education-page .education-demo-body span { font-size: .7rem; color: #526379; }
 .education-page .education-section-action { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-top: 28px; }
-.education-page .education-section-action .education-pending { margin: 0; }
 .education-page .education-story { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 6vw, 80px); }
 .education-page .education-photo { position: relative; margin: 0; border-radius: 22px; overflow: hidden; background: #031b50; }
 .education-page .education-photo img { display: block; width: 100%; height: 570px; object-fit: cover; }
@@ -97,7 +95,6 @@
 .education-page .education-benefit-cards p { color: #e2eaf2; margin-bottom: 0; }
 .education-page .education-trust { margin: 36px 0 0; font-weight: 750; }
 .education-page .education-trust span { color: #d3e2f1; font-weight: 500; margin-left: 12px; }
-.education-page .education-review-inline { color: #5a4100; background: #fff1c9; border-radius: 8px; padding: 10px 14px; font-size: .9rem; }
 .education-page .education-feature-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 .education-page .education-feature-grid .education-feature-highlight { grid-column: span 2; background: #e7f7fa; }
 .education-page .education-app, .education-page .education-conversion { background: #062a78; color: #fff; }
@@ -118,7 +115,6 @@
 .education-page .education-faq summary::after { content: "+"; position: absolute; right: 4px; color: var(--education-blue); font-size: 1.4rem; top: 14px; }
 .education-page .education-faq details[open] summary::after { content: "−"; }
 .education-page .education-faq details p { padding: 0 0 20px; color: #4a5a70; }
-.education-page .education-faq .education-review-inline { margin-top: 28px; }
 @media (max-width: 900px) {
   .education-page .education-hero-grid, .education-page .education-story, .education-page .education-app-grid { grid-template-columns: 1fr; gap: 32px; }
   .education-page .education-bento, .education-page .education-feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
